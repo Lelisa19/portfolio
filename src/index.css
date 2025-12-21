@@ -1,0 +1,36 @@
+.card{
+  border:1px solid #ccc;
+  border-radius: 10px ;
+  box-shadow:5px 5px 5px hsla(0,0%,0%,0.1);
+  padding: 20px;
+   margin: 10px;
+   text-align: center;
+   max-width: 250px;
+   display: inline-block;
+
+}
+.card img{
+  max-width:60%;
+  height: auto;
+  max-height: 400px; 
+  margin-bottom: 10px;
+}
+.card .card-title{
+  font-family: 'sanserif',Arial,;
+  margin: 0;
+  color:hsla(0,0%,20%)
+}
+.card text{
+  font-family: 'sanserif',Arial,;
+  color:hsla(0,0%,30%);
+  font-size: 14px;
+}
+/* Remove all text decorations from entire app */
+* {
+  text-decoration: none !important;
+}
+
+/* Or specifically for headings and text */
+h1, h2, h3, h4, h5, h6, p, span, div {
+  text-decoration: none !important;
+}
