@@ -5,15 +5,10 @@ import About from "./components/About/About";
 import Skills from "./components/Skills/Skills";
 import Contacts from "./components/Contact/Contact";
 import "./App.css";
-import Form from "./practice/Form";
-import UseStatecounter from "./HOOKS/useState";
-import UseStateobject from "./HOOKS/UseStateobject";
+
 function App() {
   return (
     <div className="App">
-      {/* <UseStateobject></UseStateobject> */}
-      {/* <UseStatecounter></UseStatecounter> */}
-      {/* <Form></Form> */}
       <Navbar />
       <main>
         <section id="home">
