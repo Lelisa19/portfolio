@@ -62,7 +62,7 @@ const Hero = () => {
           <div className="hero-buttons fade-in-up">
             <button 
               className="btn btn-primary"
-              onClick={() => scrollToSection('skills')}
+              onClick={() => scrollToSection('projects')}
             >
               View My Work
             </button>

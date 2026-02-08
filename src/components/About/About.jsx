@@ -6,42 +6,50 @@ const About = () => {
     <section id="about" className="about">
       <div className="container">
         <h2 className="section-title fade-in-up">About Me</h2>
+
         <div className="about-content">
           <div className="about-text">
-            <h3 className="about-subtitle">Helping Businesses Stand Out Online</h3>
-            <p className="about-description">
-             I’m a passionate web developer with over 3 years of experience creating modern, 
-             responsive, and user-friendly websites. I love turning complex problems into simple, 
-             elegant designs that users enjoy.
-              </p>
-           <p className="about-description">
-             I specialize in HTML, CSS, JavaScript, and 
-             React to build websites that help businesses stand out online,
-              engage users, and grow. I deliver fast, clean, and reliable web 
-              solutions tailored to each client’s needs.
-                  </p>
+            <h3 className="about-subtitle">
+              Building Modern, Reliable, and User-Focused Web Experiences
+            </h3>
 
             <p className="about-description">
-              When I'm not coding, you can find me exploring new technologies, 
-              contributing to open-source projects, or enjoying the great outdoors.
+              I’m a web developer who is actively learning and building modern,
+              responsive, and user-friendly websites. I enjoy breaking down
+              complex ideas into simple, clean, and maintainable solutions.
             </p>
-            
+
+            <p className="about-description">
+              My current focus is on HTML, CSS, JavaScript, and React. I follow
+              best practices such as component-based architecture, reusable
+              code, and responsive design to create scalable and professional
+              web applications.
+            </p>
+
+            <p className="about-description">
+              I continuously improve my skills by building real projects,
+              learning from documentation, and studying how experienced
+              developers structure and optimize their applications.
+            </p>
+
             <div className="about-stats">
               <div className="stat">
-                <h4>50+</h4>
-                <p>Projects Completed</p>
+                <h4>5+</h4>
+                <p>Projects Built & Improved</p>
               </div>
+
               <div className="stat">
-                <h4>3+</h4>
-                <p>Years Experience</p>
+                <h4>1+</h4>
+                <p>Year of Hands-On Learning</p>
               </div>
+
               <div className="stat">
                 <h4>100%</h4>
-                <p>Client Satisfaction</p>
+                <p>Commitment to Growth</p>
               </div>
             </div>
           </div>
-          
+
           <div className="about-image">
             <div className="image-card">
               <div className="card-content">
@@ -56,6 +64,7 @@ const About = () => {
               </div>
             </div>
           </div>
+
         </div>
       </div>
     </section>

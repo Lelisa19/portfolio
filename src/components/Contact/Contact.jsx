@@ -49,7 +49,7 @@ const Contacts = () => {
     { 
       name: 'GitHub', 
       icon: <i className="fa-brands fa-github"></i>, 
-      url: '#' 
+      url: 'https://github.com/Lelisa19' 
     },
     { 
       name: 'Facebook', 
