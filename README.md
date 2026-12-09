@@ -1,70 +1,159 @@
-# Getting Started with Create React App
+# Lelisa's Portfolio Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, responsive, and animated personal portfolio website built with React and TypeScript. This project showcases my development skills, technical knowledge, selected projects, and contact information through a visually engaging user interface.
 
-## Available Scripts
+## Overview
 
-In the project directory, you can run:
+This portfolio is designed to present my work as a Full-Stack Web Developer. It features a modern design system with animated elements, interactive project cards, responsive layouts, and carefully designed sections.
 
-### `npm start`
+The website provides visitors with an overview of my background, technical skills, projects, and ways to connect with me.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Features
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- **Hero Section:** Personal introduction with animated text, profile image, and interactive elements.
+- **About Me:** Developer introduction, background, and professional interests.
+- **Skills & Technologies:** Organized display of technical skills and development tools.
+- **Projects Showcase:** Reusable project cards supporting descriptions, technology badges, GitHub links, and optional live demos.
+- **Contact Section:** Contact information, social media links, and message form.
+- **Responsive Design:** Layouts optimized for desktop, tablet, and mobile devices.
+- **Animations:** Smooth transitions, scroll animations, and interactive hover effects.
+- **Modern UI:** Gradient backgrounds, glassmorphism, glowing accents, and custom visual styling.
 
-### `npm test`
+## Technology Stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+The project uses the following technologies (verify against the actual dependencies in `package.json`):
 
-### `npm run build`
+- React
+- TypeScript
+- JavaScript
+- Vite
+- Tailwind CSS
+- CSS
+- Framer Motion
+- Lucide React / React Icons
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Project Structure
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```text
+portfolio/
+├── public/
+│   ├── images/
+│   └── projects/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── sections/
+│   ├── data/
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── index.css
+├── index.html
+├── package.json
+├── tsconfig.json
+└── vite.config.ts
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+*The structure is illustrative. Update it to match the actual project folders.*
 
-### `npm run eject`
+## Getting Started
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Prerequisites
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Make sure you have installed:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- Node.js
+- npm
+- Git
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Installation
 
-## Learn More
+**1. Clone the repository**
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash
+git clone https://github.com/Lelisa19/YOUR-PORTFOLIO-REPOSITORY.git
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+**2. Navigate to the project directory**
 
-### Code Splitting
+```bash
+cd YOUR-PORTFOLIO-REPOSITORY
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+**3. Install dependencies**
 
-### Analyzing the Bundle Size
+```bash
+npm install
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+**4. Start the development server**
 
-### Making a Progressive Web App
+```bash
+npm run dev
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+**5. Open the application**
 
-### Advanced Configuration
+Visit `http://localhost:5173` in your browser.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## Build for Production
 
-### Deployment
+To create an optimized production build:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```bash
+npm run build
+```
 
-### `npm run build` fails to minify
+To preview the production build locally:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```bash
+npm run preview
+```
+
+## Customization
+
+You can customize the portfolio by updating:
+
+- **Personal information:** Modify the relevant section components.
+- **Profile image:** Replace the image in the `public` directory while preserving the referenced filename or updating its path.
+- **Projects:** Add or update project objects in the project data file.
+- **Skills:** Update the skills and technology information.
+- **Social links:** Update the profile URLs in the Contact and Footer components.
+- **Colors and styling:** Modify the relevant CSS or Tailwind styles.
+
+### Adding a New Project
+
+The Projects section uses reusable project cards. To add another project, add a new object to the existing project data array with its title, description, image, technologies, GitHub URL, and optional live demo URL.
+
+The same card design will automatically be reused.
+
+## Deployment
+
+This project can be deployed using services such as:
+
+- Vercel
+- Netlify
+- GitHub Pages
+
+For Vite deployment instructions, see the [Vite documentation](https://vite.dev/guide/static-deploy.html).
+
+## Author
+
+**Lelisa Temesgen**
+
+Full-Stack Web Developer
+
+- GitHub: [@Lelisa19](https://github.com/Lelisa19)
+- Email: lalootam@gmail.com
+- Location: Dire Dawa, Ethiopia
+
+## License
+
+This project is intended to showcase my personal development work. Contact me before reusing substantial portions of the design or source code.
+
+---
+
+<p align="center">
+  Built with React, TypeScript, and creativity.
+  <br/>
+  <strong>Learning • Building • Improving</strong>
+</p>
