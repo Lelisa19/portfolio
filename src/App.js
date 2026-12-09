@@ -5,6 +5,7 @@ import About from "./components/About/About";
 import Skills from "./components/Skills/Skills";
 import Contacts from "./components/Contact/Contact";
 import Projects from "./components/Projects/Projects";
+import Footer from "./components/Footer/Footer";
 import "./App.css";
 
 function App() {
@@ -28,14 +29,7 @@ function App() {
           <Contacts />
         </section>
       </main>
-      <footer className="footer">
-        <div className="container">
-          <p>
-            &copy; 2025 My Portfolio. All rights reserved. Made with ❤️ and
-            React
-          </p>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }
