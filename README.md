@@ -1,7 +1,21 @@
 # Lelisa's Portfolio Website
 
 A modern, responsive, and animated personal portfolio website built with React and TypeScript. This project showcases my development skills, technical knowledge, selected projects, and contact information through a visually engaging user interface.
+<p align="center">
+  <a href="YOUR_LIVE_PORTFOLIO_URL">
+    <img
+      src="./portfolio-preview.png"
+      alt="Lelisa Temesgen Portfolio Website"
+      width="100%"
+    />
+  </a>
+</p>
 
+<p align="center">
+  <a href="[YOUR_LIVE_PORTFOLIO_URL](https://vercel.com/laloo-td/portfolio)">
+    🌐 Visit My Live Portfolio
+  </a>
+</p>
 ## Overview
 
 This portfolio is designed to present my work as a Full-Stack Web Developer. It features a modern design system with animated elements, interactive project cards, responsive layouts, and carefully designed sections.
