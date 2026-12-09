@@ -1,115 +1,12 @@
 import React, { useEffect, useState } from "react";
-import TechCard from "./TechCard";
-import StatItem from "./StatItem";
 import {
   ArrowUpRightIcon,
-  BriefcaseIcon,
-  CodeIcon,
-  ExpressLogo,
-  FlutterLogo,
   GitHubIcon,
-  JavaScriptLogo,
-  LayersIcon,
   LinkedInIcon,
   MailIcon,
-  MongoLogo,
-  MySqlLogo,
-  NextJsLogo,
-  NodeLogo,
-  PythonLogo,
-  ReactLogo,
-  SparklesIcon,
   TelegramIcon,
-  TypeScriptLogo,
 } from "./HeroIcons";
 import "./Hero.css";
-
-const techCards = [
-  {
-    label: "React",
-    icon: <ReactLogo />,
-    positionClass: "tech-pos-react",
-    accentColor: "rgba(34, 211, 238, 0.55)",
-  },
-  {
-    label: "Next.js",
-    icon: <NextJsLogo />,
-    positionClass: "tech-pos-next",
-    accentColor: "rgba(226, 232, 240, 0.5)",
-  },
-  {
-    label: "JavaScript",
-    icon: <JavaScriptLogo />,
-    positionClass: "tech-pos-js",
-    accentColor: "rgba(250, 204, 21, 0.55)",
-  },
-  {
-    label: "TypeScript",
-    icon: <TypeScriptLogo />,
-    positionClass: "tech-pos-ts",
-    accentColor: "rgba(37, 99, 235, 0.6)",
-  },
-  {
-    label: "Node.js",
-    icon: <NodeLogo />,
-    positionClass: "tech-pos-node",
-    accentColor: "rgba(74, 222, 128, 0.5)",
-  },
-  {
-    label: "Express.js",
-    icon: <ExpressLogo />,
-    positionClass: "tech-pos-express",
-    accentColor: "rgba(192, 132, 252, 0.6)",
-  },
-  {
-    label: "MongoDB",
-    icon: <MongoLogo />,
-    positionClass: "tech-pos-mongo",
-    accentColor: "rgba(34, 197, 94, 0.5)",
-  },
-  {
-    label: "MySQL",
-    icon: <MySqlLogo />,
-    positionClass: "tech-pos-mysql",
-    accentColor: "rgba(56, 189, 248, 0.55)",
-  },
-  {
-    label: "Python",
-    icon: <PythonLogo />,
-    positionClass: "tech-pos-python",
-    accentColor: "rgba(59, 130, 246, 0.6)",
-  },
-  {
-    label: "Flutter",
-    icon: <FlutterLogo />,
-    positionClass: "tech-pos-flutter",
-    accentColor: "rgba(56, 189, 248, 0.6)",
-  },
-];
-
-// Editable hero summary metrics grounded in existing portfolio data
-const heroStats = [
-  {
-    value: "1+",
-    label: "Year of Experience",
-    icon: <BriefcaseIcon />,
-  },
-  {
-    value: "5+",
-    label: "Projects Completed",
-    icon: <LayersIcon />,
-  },
-  {
-    value: "JS / TS",
-    label: "JavaScript & TypeScript",
-    icon: <CodeIcon />,
-  },
-  {
-    value: "Always",
-    label: "Learning & Building",
-    icon: <SparklesIcon />,
-  },
-];
 
 const NAME_TEXT = "I'm Lelisa";
 const ROLE_TEXT = "Full-Stack Developer";
@@ -350,33 +247,8 @@ const Hero = () => {
               <span className="visual-spark visual-spark-2" aria-hidden="true"></span>
               <span className="visual-spark visual-spark-3" aria-hidden="true"></span>
               <span className="visual-spark visual-spark-4" aria-hidden="true"></span>
-
-              {/* Floating Glassmorphism Tech Stack Cards */}
-              <div className="hero-tech-float-layer">
-                {techCards.map((tech) => (
-                  <TechCard
-                    key={tech.label}
-                    label={tech.label}
-                    icon={tech.icon}
-                    positionClass={tech.positionClass}
-                    accentColor={tech.accentColor}
-                  />
-                ))}
-              </div>
             </div>
           </div>
-        </div>
-
-        {/* Bottom Statistics Bar */}
-        <div className="hero-stats-bar" aria-label="Portfolio highlights">
-          {heroStats.map((stat) => (
-            <StatItem
-              key={stat.label}
-              icon={stat.icon}
-              value={stat.value}
-              label={stat.label}
-            />
-          ))}
         </div>
       </div>
     </section>
